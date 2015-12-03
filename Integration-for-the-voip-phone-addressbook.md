@@ -1,6 +1,6 @@
 I'd love to have the ownCloud contacts within the voip phone. A perfect use case is to have the data on the Web, the android phone book and finally on the telephone.
 
-Intergration could be done if the contacts app would offer a link, similar like the CardDAV link. The output should be an XML like the following example:
+Intergration could be done if the contacts app would offer a link, similar like the CardDAV link. The output should be an XML (requested f.e. like /cloudphonebook.xml&Snom) like the following example:
 
 ```
 <SnomIPPhoneDirectory>
