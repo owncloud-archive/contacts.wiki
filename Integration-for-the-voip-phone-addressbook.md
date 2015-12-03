@@ -26,3 +26,5 @@ Intergration could be done if the contacts app would offer a link, similar like 
 </SnomIPPhoneDirectory>
 ```
 The example shows the xml for Snom, for Cisco voip phones it would be nearly equal, exept the inleading and end tag, this would be _CiscoIPPhoneDirectory_ instead of _SnomIPPhoneDirectory_ and culd be easy abbreviated.
+
+Link to the Snom minibrowser XML tags: http://wiki.snom.com/Category:HowTo:Minibrowser
