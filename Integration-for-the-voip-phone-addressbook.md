@@ -7,15 +7,19 @@ Intergration could be done if the contacts app would offer a link, similar like 
 <Title>ownCloud Book</Title>
 <Prompt>Prompt</Prompt>
 <DirectoryEntry>
-<Name>Max Mustermann</Name>
+<Name>Max Mustermann (work)</Name>
 <Telephone>0049891234567</Telephone>
 </DirectoryEntry>
 <DirectoryEntry>
-<Name>Erna Musterfrau</Name>
+<Name>Max Mustermann (home)</Name>
+<Telephone>004917123456789</Telephone>
+</DirectoryEntry>
+<DirectoryEntry>
+<Name>Erna Musterfrau (home)</Name>
 <Telephone>0301234567</Telephone>
 </DirectoryEntry>
 <DirectoryEntry>
-<Name>John Dow</Name>
+<Name>John Dow (mobile)</Name>
 <Telephone>001234567890</Telephone>
 </DirectoryEntry>
 <DirectoryEntry>
